@@ -1,0 +1,48 @@
+Valid variable names can start with:
+
+Letters (a–z, A–Z)
+$ (dollar sign)
+_ (underscore)
+
+Declaring Variables
+1. let
+
+Declares variables that can be reassigned.
+Block-scoped: accessible only inside the { } where declared.
+Preferred over var in modern JavaScript.
+
+2. const
+
+Declares constant variables.
+Cannot be reassigned after initialization.
+Also block-scoped.
+
+3. var
+
+Older way to declare variables.
+Function-scoped, unlike let and const.
+
+Can lead to unexpected behavior; generally avoid in modern JavaScript.
+
+4.Strings 
+
+Strings are immutable 
+Once a string is created, you cannot change its characters directly.
+
+  >>  String Concatenation .
+       using the + operator   = One disadvantage of using the + operator for string concatenation is tha
+it can lead to spacing issues if you don't carefully manage the spacing between the concatenated strings.
+
+                 += operator  = you need to add or append to an existing string, then you can use the += operator. 
+example - let greeting = 'Hello';
+          greeting += ', John!';
+          console.log(greeting); // Hello, John!
+          original string of Hello is not modified. Instead, greeting now references the new string of Hello, John!
+
+                 concat() method = 
+                 let str1 = 'Hello';
+                 let str2 = 'World';
+                 let result = str1.concat(' ', str2); 
+                 console.log(result); // Hello World
+                 concat() method is beneficial when you need to concatenate multiple strings together.
+
